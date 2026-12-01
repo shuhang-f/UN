@@ -7,8 +7,8 @@ import "./globals.css";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "UN — Your property review desk",
-  description: "A daily review desk for property managers. Prepare renewal drafts, reconcile evidence, and keep every next step on record.",
+  title: "UN — Property review & turnover desk",
+  description: "Starting in Los Angeles. Built to adapt globally. UN helps property teams spot lease deadlines, coordinate turnovers, and get vacant homes and commercial spaces back on the market sooner.",
 };
 
 export default function RootLayout({
