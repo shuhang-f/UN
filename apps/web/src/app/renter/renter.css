@@ -1,0 +1,343 @@
+.unr-shell {
+  --unr-ground: #f6f7f3;
+  --unr-surface: #fff;
+  --unr-ink: #203a30;
+  --unr-muted: #607065;
+  --unr-green: #284c38;
+  --unr-green-hover: #1e3d2b;
+  --unr-line: #e1e7dc;
+  min-height: 100dvh;
+  background: var(--unr-ground);
+  color: var(--unr-ink);
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.unr-shell *, .unr-shell *::before, .unr-shell *::after { box-sizing: border-box; }
+.unr-shell h1, .unr-shell h2, .unr-shell h3, .unr-shell p { margin-top: 0; }
+.unr-shell button, .unr-shell input, .unr-shell select, .unr-shell textarea { font: inherit; }
+.unr-shell button { cursor: pointer; }
+
+.unr-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 32px;
+  background: rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid var(--unr-line);
+}
+.unr-brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  color: var(--unr-green);
+  text-decoration: none;
+}
+.unr-monogram {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+.unr-monogram > span { color: #637547; }
+.unr-brand > span:last-child { color: var(--unr-muted); font-size: 12px; }
+
+.unr-surface-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  background: #edf1e8;
+  border: 1px solid var(--unr-line);
+  border-radius: 8px;
+  gap: 2px;
+}
+.unr-surface-switch a {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--unr-muted);
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.unr-surface-switch a:hover { color: var(--unr-ink); }
+.unr-surface-switch a.active {
+  background: #fff;
+  color: var(--unr-green);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(32, 58, 48, 0.08);
+}
+
+.unr-main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 36px 24px 64px;
+}
+.unr-hero { margin-bottom: 24px; }
+.unr-hero h1 {
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.9px;
+  margin-bottom: 8px;
+}
+.unr-hero p {
+  max-width: 640px;
+  color: #4b5d50;
+  font-size: 13px;
+  margin-bottom: 0;
+}
+
+.unr-composer {
+  background: var(--unr-surface);
+  border: 1px solid var(--unr-line);
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin-bottom: 28px;
+}
+.unr-composer form > label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--unr-ink);
+  margin-bottom: 8px;
+}
+.unr-composer textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cfd9c9;
+  border-radius: 8px;
+  background: #fbfcf9;
+  color: var(--unr-ink);
+  resize: vertical;
+  line-height: 1.6;
+}
+.unr-composer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+.unr-samples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.unr-samples button {
+  padding: 5px 10px;
+  border: 1px solid var(--unr-line);
+  border-radius: 6px;
+  background: #f7f9f3;
+  color: var(--unr-muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+.unr-samples button.selected {
+  background: #e8efdf;
+  border-color: #c5d6b4;
+  color: var(--unr-green);
+}
+.unr-primary {
+  padding: 9px 16px;
+  border: 1px solid var(--unr-green);
+  border-radius: 7px;
+  background: var(--unr-green);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+}
+.unr-primary:hover { background: var(--unr-green-hover); }
+
+.unr-inferred {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--unr-line);
+}
+.unr-inferred-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 12px;
+}
+.unr-inferred-head strong { font-size: 12px; color: var(--unr-ink); }
+.unr-inferred-head span { font-size: 11px; color: var(--unr-muted); }
+
+.unr-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.unr-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid #d5dfcd;
+  border-radius: 7px;
+  background: #f7faf3;
+  font-size: 12px;
+}
+.unr-chip span { color: var(--unr-muted); font-size: 11px; }
+.unr-chip select,
+.unr-chip input {
+  border: 0;
+  background: transparent;
+  color: var(--unr-green);
+  font-weight: 600;
+  font-size: 12px;
+  padding: 0;
+}
+.unr-chip input { width: 64px; }
+.unr-toggle-chip {
+  padding: 6px 11px;
+  border: 1px solid var(--unr-line);
+  border-radius: 7px;
+  background: #fff;
+  color: var(--unr-muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+.unr-toggle-chip.active {
+  background: #e8efdf;
+  border-color: #9eb886;
+  color: var(--unr-green);
+  font-weight: 600;
+}
+
+.unr-results-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.unr-results-head > div {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+.unr-results-head h2 { font-size: 17px; margin-bottom: 0; }
+.unr-results-head span { font-size: 12px; color: var(--unr-muted); }
+.unr-link-btn {
+  border: 0;
+  background: transparent;
+  color: var(--unr-green);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 0;
+}
+
+.unr-grid {
+  display: grid;
+  gap: 14px;
+}
+.unr-card {
+  background: var(--unr-surface);
+  border: 1px solid var(--unr-line);
+  border-radius: 11px;
+  padding: 20px 22px;
+}
+.unr-card.strong-match { border-left: 3px solid #4d6d39; }
+.unr-card.tradeoff-match { border-left: 3px solid #9d7427; }
+.unr-card.outside-preferences { opacity: 0.78; }
+
+.unr-card-badges {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.unr-badge, .unr-tier {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.unr-badge.available-now { background: #eaf1df; color: #3d5d2b; }
+.unr-badge.coming-soon { background: #faf1dd; color: #8b621f; }
+.unr-tier.strong-match { background: #eff5e9; color: #284c38; }
+.unr-tier.tradeoff-match { background: #fbf4e4; color: #8b621f; }
+.unr-tier.outside-preferences { background: #f0f2ee; color: var(--unr-muted); }
+
+.unr-card-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+.unr-card-title h3 { font-size: 16px; margin-bottom: 0; }
+.unr-card-title strong { font-size: 18px; color: var(--unr-green); }
+.unr-card-title small { font-size: 11px; font-weight: 400; color: var(--unr-muted); }
+
+.unr-card-meta { font-size: 12px; color: var(--unr-muted); margin-bottom: 12px; }
+.unr-reasons {
+  margin: 0 0 12px;
+  padding-left: 18px;
+  color: #3a4f41;
+  font-size: 12px;
+}
+.unr-reasons li + li { margin-top: 4px; }
+
+.unr-tradeoff {
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  background: #fcf8eb;
+  border: 1px solid #ede1bc;
+  border-radius: 8px;
+  color: #7c5c20;
+  font-size: 12px;
+}
+.unr-tradeoff strong { display: block; font-size: 11px; margin-bottom: 2px; }
+.unr-tradeoff p { margin: 0; }
+
+.unr-card-footer {
+  padding-top: 10px;
+  border-top: 1px solid #edf0e7;
+  font-size: 11px;
+  color: var(--unr-muted);
+}
+
+.unr-empty {
+  padding: 36px 24px;
+  text-align: center;
+  background: #fff;
+  border: 1px dashed #cfd9c9;
+  border-radius: 11px;
+}
+.unr-empty h3 { font-size: 15px; margin-bottom: 6px; }
+.unr-empty p { margin: 0; color: var(--unr-muted); font-size: 12px; }
+
+.unr-held-note {
+  margin: 14px 0 0;
+  font-size: 12px;
+  color: var(--unr-muted);
+}
+
+.unr-footer {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--unr-line);
+  display: grid;
+  gap: 4px;
+}
+.unr-footer strong { font-size: 12px; color: var(--unr-green); }
+.unr-footer span { font-size: 11px; color: var(--unr-muted); }
+
+@media (max-width: 650px) {
+  .unr-topbar { padding: 14px 16px; }
+  .unr-main { padding: 24px 16px 48px; }
+  .unr-hero h1 { font-size: 24px; }
+  .unr-composer { padding: 16px; }
+  .unr-card { padding: 16px; }
+}

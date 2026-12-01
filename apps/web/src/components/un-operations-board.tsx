@@ -8,11 +8,11 @@ type Filter = "all" | "leasing" | "late";
 const money = (value: number) => value.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
 const date = (value: string) => new Date(`${value}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 const labels: Record<UnOperationalReview["status"], string> = {
-  "ready-to-list": "Leasing preparation",
-  "turnover-needed": "Turnover first",
+  "ready-to-list": "Available now",
+  "turnover-needed": "Coming soon",
   "late-rent": "Balance to review",
   "payment-pending": "Payment processing",
-  "needs-evidence": "Needs evidence",
+  "needs-evidence": "Needs review",
   upcoming: "Not past due",
   settled: "Reconciled",
 };
@@ -58,6 +58,6 @@ export function UNOperationsBoard({ asOf }: { asOf: string }) {
       <div className="un-ops-next"><h4>Suggested next steps</h4><ol>{review.tasks.map((task) => <li key={task.title}><strong>{task.title}</strong><p>{task.detail}</p><span>{task.owner}</span></li>)}</ol></div>
       <details className="un-ops-evidence"><summary>View {review.evidence.length} source record{review.evidence.length === 1 ? "" : "s"}<span>Evidence available by {date(asOf)}</span></summary>{review.evidence.length === 0 && <p>No dated source records are available yet.</p>}{review.evidence.map((evidence) => <article key={evidence.id}><header><span>{evidence.kind === "database" ? "Mock database" : evidence.kind}</span><time dateTime={evidence.date}>{date(evidence.date)}</time></header><h4>{evidence.title}</h4><p>{evidence.body}</p><code>{evidence.id}</code></article>)}</details>
     </article>)}</div>}
-    <footer className="un-ops-footer">Two additional fictional units, 05 and 17, join the existing 12 and 21 for this operations view. Lease expiry alone never marks a unit vacant. No listings or messages are published or sent.</footer>
+    <footer className="un-ops-footer">Available now (confirmed ready), Coming soon (conditional on turnover), and Needs review (unresolved). Under California just-cause rules, lease expiry alone never marks a unit vacant.</footer>
   </section>;
 }

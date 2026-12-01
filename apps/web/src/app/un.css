@@ -615,5 +615,9 @@
 .un-metrics-items { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; color: var(--un-muted); font-size: 12px; }
 .un-metrics-items strong { color: var(--un-green); font-size: 14px; font-weight: 600; margin-right: 4px; }
 .un-metrics-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; }
+.un-surface-switch { display: inline-flex; align-items: center; padding: 3px; background: #edf1e8; border: 1px solid var(--un-line); border-radius: 8px; gap: 2px; }
+.un-surface-switch a { padding: 5px 11px; border-radius: 6px; font-size: 11px; font-weight: 500; color: var(--un-muted); text-decoration: none; transition: background .15s ease, color .15s ease; }
+.un-surface-switch a:hover { color: var(--un-ink); }
+.un-surface-switch a.active { background: #fff; color: var(--un-green); font-weight: 600; box-shadow: 0 1px 2px rgba(32, 58, 48, 0.08); }
 @media (max-width: 1000px) { .un-workflow-banner { align-items: flex-start; flex-direction: column; } }
 @media (max-width: 650px) { .un-workflow-banner { padding: 16px; } .un-workflow-banner .un-secondary { width: 100%; } .un-handoff-picker select { width: 100%; } .un-metrics-bar { padding: 12px 14px; } }
